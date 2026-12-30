@@ -1,11 +1,11 @@
 {
-  "notes": "Release v0.3.25",
-  "version": "0.3.25",
-  "pub_date": "2026-11-25T15:30:27Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaDNaSVh2SW5XL2NvZ2RPaFJvbko1dDFqWU9jUUJ5WmlOQXUrM2VyV0t6U3lXWFdGNlZweC96T0NVbWxEZ0Z4MGFBZnkzbmFPT2R5TzI1Y2VhUUNuQWszUkFWYWgvb2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjIwNjI1CWZpbGU6UkVMRVZPLUdTQ18wLjMuMjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4yNQowSFQ0Vm5GbVRMRzdaWUlJZkJkS1YyMkR2UzFXN1lRdUJXdTFQd0owZFJxaHpjQ3ZUR2hCcElVQkdCN0lJOUtOV25GMVIxQjAvVXhrS3lZOFhvc1BDUT09Cg==",
-      "url": "https://github.com/MrGatoUIO/relevo-updates/releases/download/v0.3.25/RELEVO-GSC_0.3.25_x64-setup.exe"
-    }
-  }
+    "version":  "v0.4.0",
+    "notes":  "Buscador global Ctrl+K en todo RELEVO; bandeja de notificaciones unificada (menciones, mensajes directos, vencidos y asignaciones); dashboard mi dia con tareas de agenda y menciones; vista de carga del equipo; plantillas de respuesta en tickets y seguimientos; limpieza de la integracion Asana retirada.",
+    "pub_date":  "2026-12-30T21:10:14Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaDNaSVh2SW5XL2FuNnZuNkRCQVdVTDQzV05LTENCNktwM0xvTVZBWXZsNVQxREQ0bzh6Q2s2c0RveHc1Rmpkb3hXNTcwOE9TMFRzd1JndFNOUThmaGpUWmI5ZW1JU1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY1MDA4CWZpbGU6UkVMRVZPLUdTQ18wLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKRXlWWlRjTnFOckpZQlpJQkM4Z3JGSi93SXRpSjQxTERiYkxHdUJHWjR6WlQwSjN4aUhTMnE5TmhzeVFXa0ZIbkRYMjIzY0x6RjZocmg5cU1uYkQ2RFE9PQo=",
+                                             "url":  "https://github.com/MrGatoUIO/relevo-updates/releases/download/v0.4.0/RELEVO-GSC_0.4.0_x64-setup.exe"
+                                         }
+                  }
 }
